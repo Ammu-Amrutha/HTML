@@ -1,0 +1,88 @@
+Biodata.html
+<html>
+<head>
+<title>biodata</title>
+</head>
+<body>
+<center>
+<h1><b>BIODATA</b></h1>
+</center>
+<ul type="circle">
+<li>Name:Rahul Krishna</li>
+<li>Age:21</li>
+<li>Gender:Male</li>
+<li>Father's name:Krishnakumar V</li>
+<li>Mother's name:Reshma K</li>
+</ul>
+<a href="Education.html">My educational qualfication</a>
+</body>
+</html>
+Education.html
+<html>
+<head>
+<title>qualification</title>
+</head>
+<body>
+<center>
+<h1>Educational Qualification</h1>
+<table border="4" cellpadding="2" cellspacing="2' width="75%">
+<tr>
+<th colspan="3">Qualification And Institute</th>
+<th colspan="2">Mark</th>
+</tr>
+<tr>
+<th>Education</th>
+<th>Year of Pass</th>
+<th>Institute</th>
+<th>Total mark</th>
+<th>Percentage</th>
+</tr>
+<tr>
+<td>SSLC</td>
+<td>2019</td>
+<td rowspan="2">Govt.HS Alappuzha</td>
+<td>500</td>
+<td>89%</td>
+</tr>
+<tr>
+<td>Plus Two</td>
+<td>2021</td>
+<td>1107</td>
+<td>92%</td>
+</tr>
+<tr>
+<td>Graduation</td>
+<td>2024</td>
+<td>SD College Alappuzha</td>
+<td>600</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>ML Course</td>
+<td>2024</td>
+<td>InfoTech Ernakulam</td>
+<td>100</td>
+<td>70%</td>
+</tr>
+<tr>
+<td>AI Course</td>
+<td>2024</td>
+<td>Qspiders Palarivattom</td>
+<td>60</td>
+<td>71%</td>
+</tr>
+</table>
+<a href="Profile.html">My profile photo</a>
+</center>
+</body>
+</html>
+<html>
+<head>
+<title>Photo</title>
+</head>
+<body>
+<center>
+<img src="11.png" width="150" height="150" border="0"/>
+</center>
+</body>
+</html
